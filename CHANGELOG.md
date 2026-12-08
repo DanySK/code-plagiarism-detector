@@ -1,3 +1,37 @@
+## [12.1.5](https://github.com/DanySK/code-plagiarism-detector/compare/12.1.4...12.1.5) (2026-12-08)
+
+### Dependency updates
+
+* **deps:** update dependency com.github.ajalt.clikt:clikt to v5.2.0 ([#1331](https://github.com/DanySK/code-plagiarism-detector/issues/1331)) ([aa9fa05](https://github.com/DanySK/code-plagiarism-detector/commit/aa9fa05de17bd336d1fad0173a018910601282ba))
+* **deps:** update dependency io.mockk:mockk to v1.14.12 ([#1320](https://github.com/DanySK/code-plagiarism-detector/issues/1320)) ([5ef8727](https://github.com/DanySK/code-plagiarism-detector/commit/5ef87274d17a7624b9febd3801f188bde6df68d3))
+* **deps:** update dependency io.mockk:mockk to v1.14.13 ([#1339](https://github.com/DanySK/code-plagiarism-detector/issues/1339)) ([7a87006](https://github.com/DanySK/code-plagiarism-detector/commit/7a87006f8856f7f9a7b4e6fb69fa5937be662d5f))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([#1321](https://github.com/DanySK/code-plagiarism-detector/issues/1321)) ([d6cae0f](https://github.com/DanySK/code-plagiarism-detector/commit/d6cae0fbcb6e155b2e7cf59c74adedc468320c88))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#1332](https://github.com/DanySK/code-plagiarism-detector/issues/1332)) ([45f2c1c](https://github.com/DanySK/code-plagiarism-detector/commit/45f2c1c6896b1fb2c61418e8e91cbef31f7aa78b))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#1336](https://github.com/DanySK/code-plagiarism-detector/issues/1336)) ([2e895e6](https://github.com/DanySK/code-plagiarism-detector/commit/2e895e616db6aca886ede42bd50f1fae69aaf6a6))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1343](https://github.com/DanySK/code-plagiarism-detector/issues/1343)) ([1447c95](https://github.com/DanySK/code-plagiarism-detector/commit/1447c9501b7025400e8a31ad3ff3515aee48f4b7))
+* **deps:** update gradle to v9.9.0 ([#1323](https://github.com/DanySK/code-plagiarism-detector/issues/1323)) ([06ceaee](https://github.com/DanySK/code-plagiarism-detector/commit/06ceaeea95de6c44d4a273d347e8ae7c5738792d))
+* **deps:** update gradle to v9.9.1 ([#1326](https://github.com/DanySK/code-plagiarism-detector/issues/1326)) ([b0c0b18](https://github.com/DanySK/code-plagiarism-detector/commit/b0c0b18651a77b21e124b7c79dff6c557eb3c965))
+* **deps:** update gradle to v9.9.2 ([#1334](https://github.com/DanySK/code-plagiarism-detector/issues/1334)) ([493a6e6](https://github.com/DanySK/code-plagiarism-detector/commit/493a6e64f3fda3958fb0207f8e9e7a67244ec8ee))
+* **deps:** update gradle to v9.9.3 ([#1337](https://github.com/DanySK/code-plagiarism-detector/issues/1337)) ([b355789](https://github.com/DanySK/code-plagiarism-detector/commit/b35578989bea86a92f22b83525eddb05e8e9c3b6))
+* **deps:** update kotest to v6.2.7 ([#1328](https://github.com/DanySK/code-plagiarism-detector/issues/1328)) ([672a67b](https://github.com/DanySK/code-plagiarism-detector/commit/672a67bd08fb15a518dc4493494228fa1f306052))
+* **deps:** update logback monorepo to v1.6.7 ([#1330](https://github.com/DanySK/code-plagiarism-detector/issues/1330)) ([6a5150b](https://github.com/DanySK/code-plagiarism-detector/commit/6a5150b2c3cce9c8f67adaa3d98770a9cd0002cf))
+* **deps:** update logback monorepo to v1.6.8 ([#1333](https://github.com/DanySK/code-plagiarism-detector/issues/1333)) ([90208b8](https://github.com/DanySK/code-plagiarism-detector/commit/90208b801928c376d84eea6b04387b797a678855))
+* **deps:** update node.js to 26.14 ([#1342](https://github.com/DanySK/code-plagiarism-detector/issues/1342)) ([b5a0454](https://github.com/DanySK/code-plagiarism-detector/commit/b5a045435f5a00877108b8cbecac83fa6175773c))
+* **deps:** update plugin publishoncentral to v9.3.1 ([#1324](https://github.com/DanySK/code-plagiarism-detector/issues/1324)) ([62f1f9f](https://github.com/DanySK/code-plagiarism-detector/commit/62f1f9f79677a7e3bb24c4c113104dd3ad84b18a))
+* **deps:** update plugin publishoncentral to v9.3.2 ([#1327](https://github.com/DanySK/code-plagiarism-detector/issues/1327)) ([ca25b38](https://github.com/DanySK/code-plagiarism-detector/commit/ca25b38292e5aed4ec045c14f60bcfcee67915b2))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#1335](https://github.com/DanySK/code-plagiarism-detector/issues/1335)) ([47f63f4](https://github.com/DanySK/code-plagiarism-detector/commit/47f63f49395c963bd1a94bf79de5df3ba8abd1a4))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1341](https://github.com/DanySK/code-plagiarism-detector/issues/1341)) ([ec5206c](https://github.com/DanySK/code-plagiarism-detector/commit/ec5206cb6d99b0f2d71d576a34dbad4688cfc17b))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#1346](https://github.com/DanySK/code-plagiarism-detector/issues/1346)) ([dafe42d](https://github.com/DanySK/code-plagiarism-detector/commit/dafe42d82b48fbde0fe5d793b106195625bdc6a3))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1338](https://github.com/DanySK/code-plagiarism-detector/issues/1338)) ([1e216a3](https://github.com/DanySK/code-plagiarism-detector/commit/1e216a3f34397c53b4c93c4a3dce868d5cb9dc3a))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.51 ([#1322](https://github.com/DanySK/code-plagiarism-detector/issues/1322)) ([7c38750](https://github.com/DanySK/code-plagiarism-detector/commit/7c38750605ba60f5f22bb36e4470a2c12903c70b))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.52 ([#1329](https://github.com/DanySK/code-plagiarism-detector/issues/1329)) ([c3068b7](https://github.com/DanySK/code-plagiarism-detector/commit/c3068b78ea0265ed129464bf27554bc131b610d9))
+
 ## [12.1.4](https://github.com/DanySK/code-plagiarism-detector/compare/12.1.3...12.1.4) (2026-11-09)
 
 ### Dependency updates
